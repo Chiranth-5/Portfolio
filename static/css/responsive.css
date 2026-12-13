@@ -1,0 +1,36 @@
+/* ===== Tablet ===== */
+@media (max-width: 860px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-photo { max-width: 280px; }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 640px) {
+  .nav-toggle { display: block; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 0.9rem 1.5rem; border-top: 1px solid var(--border); }
+
+  .hero { padding: 4.5rem 0 3.5rem; }
+  .hero h1 { font-size: 2.4rem; }
+  .typed-line { font-size: 1.15rem; }
+
+  .section { padding: 3.5rem 0; }
+
+  .skills-grid,
+  .projects-grid { grid-template-columns: 1fr; }
+
+  .entry-head { flex-direction: column; gap: 0.2rem; }
+}
