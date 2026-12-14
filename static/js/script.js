@@ -1,7 +1,7 @@
 // Typing animation in the hero ("I am a ...")
 if (window.Typed) {
   new Typed("#typed", {
-    strings: ["Software Engineer.", "Backend Developer.", "Problem Solver."], // edit these
+    strings: ["Systems Engineer.", "HPC Monitoring Engineer.", "Software Engineer."], // edit these
     typeSpeed: 60,
     backSpeed: 35,
     backDelay: 1500,
