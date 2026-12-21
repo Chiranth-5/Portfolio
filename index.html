@@ -35,7 +35,6 @@
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#leetcode">LeetCode</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -68,10 +67,10 @@
         </div>
 
         <div class="stats">
-          <div class="stat"><span class="stat-num">3.83</span><span class="stat-label">Graduate GPA (MS CS)</span></div>
+          <div class="stat"><span class="stat-num">3.84</span><span class="stat-label">Graduate GPA (MS CS)</span></div>
           <div class="stat"><span class="stat-num">2.5 yrs</span><span class="stat-label">Industry experience at Accenture</span></div>
-          <div class="stat"><span class="stat-num">18</span><span class="stat-label">HPC nodes monitored</span></div>
-          <div class="stat"><span class="stat-num">$10K+</span><span class="stat-label">Saved per year in vendor costs</span></div>
+          <div class="stat"><span class="stat-num">2</span><span class="stat-label">Internships in the USA</span></div>
+          <a href="https://leetcode.com/u/Chiranth_5/" target="_blank" rel="noopener" class="stat stat-link"><span class="stat-num">200+</span><span class="stat-label">LeetCode problems solved, 700+ submissions <i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
         </div>
       </div>
     </section>
@@ -118,7 +117,7 @@
               <span class="date">Aug 2024 – Dec 2026</span>
             </div>
             <p class="entry-sub">University of Colorado Denver</p>
-            <p><strong>GPA:</strong> 3.83 / 4.0</p>
+            <p><strong>GPA:</strong> 3.84 / 4.0</p>
             <p class="muted">
               Coursework: Advanced Computer Architecture, Algorithms, Operating System Concepts,
               Deep Learning, Computer Vision, Cyber/Infrastructure Defense, Theory of Automata,
@@ -132,9 +131,10 @@
               <span class="date">2017 – 2021</span>
             </div>
             <p class="entry-sub">RV College of Engineering, Bengaluru</p>
+            <p><strong>Admission:</strong> Ranked 2,397 of ~300,000 students (top 1%) in KCET, Karnataka's state engineering entrance exam (Mathematics, Physics &amp; Chemistry)</p>
             <p class="muted">
               Coursework: Programming in C, Operations Research, Graph Theory, Big Data Analytics,
-              Predictive Analytics, Enterprise Information Systems
+              Predictive Analytics, Enterprise Information Systems, Engineering Statistics, Supply Chain Management
             </p>
           </article>
         </div>
@@ -163,6 +163,9 @@
             <ul class="tags">
               <li>Prometheus</li><li>PromQL</li><li>Grafana</li><li>Ganglia</li><li>Slurm</li><li>systemd</li><li>Rocky Linux</li><li>Bash</li>
             </ul>
+            <a href="https://github.com/Chiranth-5/Systems-Intern" target="_blank" rel="noopener" class="card-link" style="display: inline-block; margin-top: 0.75rem;">
+              <i class="fa-brands fa-github"></i> View reports and run books on GitHub
+            </a>
           </article>
 
           <article class="entry">
@@ -313,13 +316,16 @@
                 Overhead studies with custom /proc samplers found the GPU exporter's own counter misses ~99% of its cost,
                 and put the whole stack at under 1.3% of a node at peak.
               </p>
-              <!-- PLACEHOLDER P7: the Go instrumentation tool. What it reads, how it exposes the data, how you validated it, and the results -->
               <p>
-                Wrote a small instrumentation tool in Go to capture the child-process CPU time and memory that standard exporters miss.
-                <span class="ph">[P7] What it reads, how it exposes the data, how you validated it, and the results.</span>
+                Found that the GPU exporter's built-in CPU metric reports only 1–2% of its real cost (0.006 s vs ~0.5 s per scrape),
+                because each scrape starts an untracked nvidia-smi child process. Proposed adding child-process CPU and peak-memory
+                metrics to the exporter so Prometheus tracks the true overhead without a sampler script.
               </p>
-              <p class="card-skills"><strong>Skills:</strong> Prometheus, Grafana, CUDA C++, Go, Bash, Slurm, nvidia-smi</p>
-              <span class="card-link muted-link">Advisor: Prof. Gita Alaghband</span>
+              <p class="card-skills"><strong>Skills:</strong> Prometheus, Grafana, CUDA C++, Bash, Slurm, nvidia-smi</p>
+              <a href="https://github.com/Chiranth-5/MS-Project" target="_blank" rel="noopener" class="card-link">
+                <i class="fa-brands fa-github"></i> View on GitHub
+              </a>
+              <span class="muted-link" style="font-size: 0.9rem; margin-top: 0.35rem;">Advisor: Prof. Gita Alaghband</span>
             </div>
           </article>
 
@@ -354,31 +360,6 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ LEETCODE ============ -->
-    <!-- Numbers are a snapshot from Dec 2026: update them by hand when they change -->
-    <section id="leetcode" class="section">
-      <div class="container">
-        <h2 class="section-title">LeetCode</h2>
-        <p class="muted">Data structures and algorithms practice.</p>
-
-        <div class="stats lc-stats">
-          <div class="stat"><span class="stat-num">209</span><span class="stat-label">Problems solved</span></div>
-          <div class="stat"><span class="stat-num">773</span><span class="stat-label">Total submissions</span></div>
-          <div class="stat"><span class="stat-num">132</span><span class="stat-label">Active days</span></div>
-        </div>
-
-        <div class="lc-breakdown">
-          <span class="lc-pill lc-easy">Easy <strong>71</strong></span>
-          <span class="lc-pill lc-medium">Medium <strong>128</strong></span>
-          <span class="lc-pill lc-hard">Hard <strong>10</strong></span>
-        </div>
-
-        <a href="https://leetcode.com/u/Chiranth_5/" target="_blank" rel="noopener" class="btn btn-outline">
-          <i class="fa-solid fa-code"></i> View LeetCode profile
-        </a>
       </div>
     </section>
 

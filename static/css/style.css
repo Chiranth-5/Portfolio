@@ -128,6 +128,9 @@ p { margin: 0 0 1rem; }
 }
 .stat-num { display: block; font-size: 1.75rem; font-weight: 700; }
 .stat-label { font-size: 0.85rem; color: var(--muted); }
+.stat-link { color: inherit; text-decoration: none; transition: border-color 0.2s; }
+.stat-link:hover { border-color: var(--accent); }
+.stat-link i { font-size: 0.7rem; margin-left: 0.2rem; }
 
 /* ===== Sections ===== */
 .section { padding: 5rem 0; border-top: 1px solid var(--border); }
@@ -288,20 +291,6 @@ p { margin: 0 0 1rem; }
   border-radius: 4px;
   font-weight: 600;
 }
-
-/* ===== LeetCode ===== */
-.lc-stats { grid-template-columns: repeat(3, 1fr); margin-top: 1.5rem; }
-.lc-breakdown { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0 1.75rem; }
-.lc-pill {
-  font-size: 0.85rem;
-  padding: 0.35rem 0.9rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-}
-.lc-pill strong { margin-left: 0.3rem; }
-.lc-easy   { color: #1a7f37; background: #eaf7ee; }
-.lc-medium { color: #9a6700; background: #fff6e0; }
-.lc-hard   { color: #c62828; background: #fdecec; }
 
 /* ===== Contact ===== */
 .contact p { color: var(--muted); max-width: 520px; margin-bottom: 1.5rem; }
