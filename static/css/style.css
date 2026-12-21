@@ -173,6 +173,7 @@ p { margin: 0 0 1rem; }
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
+  object-position: center 40%;
   border-radius: var(--radius);
 }
 
